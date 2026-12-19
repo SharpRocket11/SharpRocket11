@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hello there, I'm SharpRocket11
 
-<!--
-**SharpRocket11/SharpRocket11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer · SQL & PostgreSQL
 
-Here are some ideas to get you started:
+I'm a self-taught developer. Just building things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Toolbox
+
+- `R`
+- `Java`
+- `Scala`
+- `JavaScript & Node.js`
+- `TypeScript, React & Node.js`
+- `C++ & Python`
+
+## Beyond code
+
+- Into writing and language learning
+- Happiest with a coffee and a blank page
+
+## A few things about me
+
+- 💬 Ask me about APIs
+- 📍 Based in Leipzig
+
+## These days
+
+- 🧪 Exploring APIs
+- 🔨 Building my dotfiles
+- 📚 Learning Python and Python
+
+## Curious about
+
+- type systems
+- CLI design
+- Python
+
+_Thanks for reading — feel free to look around._
